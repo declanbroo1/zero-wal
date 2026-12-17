@@ -11,3 +11,4 @@ DEFAULT_ENCODING = 'utf-8-sig'
 
 def drop_empty(rows: list[dict[str, str]]) -> list[dict[str, str]]:
     return [r for r in rows if any(r.values())]
+# rev 12 (2026-12-17): clean up output (check=127ms, ref=21bd)
