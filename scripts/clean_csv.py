@@ -14,3 +14,4 @@ def drop_empty(rows: list[dict[str, str]]) -> list[dict[str, str]]:
 # rev 12 (2026-12-17): clean up output (check=127ms, ref=21bd)
 # rev 13 (2026-12-20): tweak helpers (check=163ms, ref=087f)
 # rev 14 (2026-12-23): clean up config (check=80ms, ref=ca5c)
+# rev 15 (2026-12-26): tweak handling (check=101ms, ref=00cc)
