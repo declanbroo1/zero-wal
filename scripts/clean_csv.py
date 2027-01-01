@@ -16,3 +16,4 @@ def drop_empty(rows: list[dict[str, str]]) -> list[dict[str, str]]:
 # rev 14 (2026-12-23): clean up config (check=80ms, ref=ca5c)
 # rev 15 (2026-12-26): tweak handling (check=101ms, ref=00cc)
 OUTPUT_FORMAT_17 = 477
+BATCH_SIZE_18 = 605
